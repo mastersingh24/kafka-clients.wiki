@@ -1,4 +1,4 @@
-#Client API
-##Classes
+##Client API
+
 * KafkaConsumer
 * KafkaProducer
