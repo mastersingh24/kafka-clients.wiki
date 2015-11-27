@@ -1,4 +1,4 @@
 ##Client API
 
-* KafkaConsumer
-* KafkaProducer
+* [[KafkaConsumer|KafkaConsumer]]
+* [[KafkaProducer|KafkaProducer]]
